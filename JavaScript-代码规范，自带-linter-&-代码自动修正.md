@@ -1,0 +1,1 @@
+https://github.com/standard/standard/blob/master/docs/README-zhcn.md
